@@ -78,7 +78,7 @@ export default function HeroSection() {
             {/* Main Featured Burger Card */}
             <div className="relative col-span-7 overflow-hidden rounded-3xl border border-stone-200/70 bg-stone-900 shadow-xl">
               <img
-                src="/images/dish-burger.jpg"
+                src={process.env.PUBLIC_URL + "/images/dish-burger.jpg"}
                 alt="Double Truffle Smash Burger with crispy fries"
                 className="h-72 w-full object-cover transition duration-500 hover:scale-105 sm:h-96"
               />
@@ -97,7 +97,7 @@ export default function HeroSection() {
             <div className="col-span-5 flex flex-col gap-3.5 sm:gap-4">
               <div className="relative flex-1 overflow-hidden rounded-3xl border border-stone-200/70 bg-white shadow-lg">
                 <img
-                  src="/images/dish-poke.jpg"
+                  src={process.env.PUBLIC_URL + "/images/dish-poke.jpg"}
                   alt="Fresh Atlantic Salmon and Mango Poke Bowl"
                   className="h-36 w-full object-cover transition duration-500 hover:scale-105 sm:h-44"
                 />
@@ -109,7 +109,7 @@ export default function HeroSection() {
 
               <div className="relative flex-1 overflow-hidden rounded-3xl border border-stone-200/70 bg-white shadow-lg">
                 <img
-                  src="/images/dish-pasta.jpg"
+                  src={process.env.PUBLIC_URL + "/images/dish-pasta.jpg"}
                   alt="Creamy Rigatoni Alla Vodka with Burrata"
                   className="h-36 w-full object-cover transition duration-500 hover:scale-105 sm:h-44"
                 />
@@ -125,7 +125,7 @@ export default function HeroSection() {
           <div className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-stone-200 bg-white/95 px-4 py-3 shadow-md backdrop-blur sm:absolute sm:-bottom-5 sm:left-6 sm:right-6 sm:mt-0">
             <div className="flex items-center gap-3">
               <img
-                src="/images/dish-tacos.jpg"
+                src={process.env.PUBLIC_URL + "/images/dish-tacos.jpg"}
                 alt="Crispy Birria Street Tacos"
                 className="h-11 w-11 rounded-xl object-cover"
               />
