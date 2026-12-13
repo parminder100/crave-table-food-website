@@ -35,7 +35,7 @@ export default function FeaturedDeals() {
 
             <div className="shrink-0 overflow-hidden rounded-2xl border border-white/10 shadow-xl sm:w-44">
               <img
-                src="/images/dish-burger.jpg"
+                src={process.env.PUBLIC_URL + "/images/dish-burger.jpg"}
                 alt="Weekend Smash Burger Bundle"
                 className="h-40 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-44"
               />
