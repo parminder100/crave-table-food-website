@@ -24,7 +24,7 @@ export const MENU_ITEMS = [
     tag: "Bestseller",
     tagTone: "bg-orange-600 text-white",
     dietary: "Chef's Pick",
-    image: "/images/dish-burger.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-burger.jpg",
     inBagCount: 1,
   },
   {
@@ -41,7 +41,7 @@ export const MENU_ITEMS = [
     tag: "High Protein",
     tagTone: "bg-emerald-700 text-white",
     dietary: "Gluten-Free",
-    image: "/images/dish-poke.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-poke.jpg",
     inBagCount: 1,
   },
   {
@@ -58,7 +58,7 @@ export const MENU_ITEMS = [
     tag: "Trending",
     tagTone: "bg-amber-500 text-stone-950",
     dietary: "Vegetarian",
-    image: "/images/dish-pasta.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-pasta.jpg",
     inBagCount: 0,
   },
   {
@@ -75,7 +75,7 @@ export const MENU_ITEMS = [
     tag: "Spicy Favorite",
     tagTone: "bg-rose-600 text-white",
     dietary: "House Salsa",
-    image: "/images/dish-tacos.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-tacos.jpg",
     inBagCount: 0,
   },
   {
@@ -92,7 +92,7 @@ export const MENU_ITEMS = [
     tag: "Sweet Finish",
     tagTone: "bg-stone-900 text-white",
     dietary: "Vegetarian",
-    image: "/images/dish-dessert.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-dessert.jpg",
     inBagCount: 1,
   },
   {
@@ -109,7 +109,7 @@ export const MENU_ITEMS = [
     tag: "Limited",
     tagTone: "bg-stone-800 text-amber-200",
     dietary: "Chef's Pick",
-    image: "/images/dish-burger.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-burger.jpg",
     inBagCount: 0,
   },
   {
@@ -126,7 +126,7 @@ export const MENU_ITEMS = [
     tag: "Fresh Daily",
     tagTone: "bg-emerald-700 text-white",
     dietary: "Dairy-Free",
-    image: "/images/dish-poke.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-poke.jpg",
     inBagCount: 0,
   },
   {
@@ -143,7 +143,7 @@ export const MENU_ITEMS = [
     tag: "Chef's Table",
     tagTone: "bg-orange-600 text-white",
     dietary: "Vegetarian",
-    image: "/images/dish-pasta.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-pasta.jpg",
     inBagCount: 0,
   },
 ];
@@ -164,7 +164,7 @@ export const WISHLIST_ITEMS = [
     tag: "Saved Favorite",
     tagTone: "bg-rose-600 text-white",
     dietary: "Chef's Pick",
-    image: "/images/dish-burger.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-burger.jpg",
     savedAt: "Saved today",
   },
   {
@@ -181,7 +181,7 @@ export const WISHLIST_ITEMS = [
     tag: "High Protein",
     tagTone: "bg-emerald-700 text-white",
     dietary: "Gluten-Free",
-    image: "/images/dish-poke.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-poke.jpg",
     savedAt: "Saved 2 days ago",
   },
   {
@@ -198,7 +198,7 @@ export const WISHLIST_ITEMS = [
     tag: "Sweet Craving",
     tagTone: "bg-stone-900 text-white",
     dietary: "Vegetarian",
-    image: "/images/dish-dessert.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-dessert.jpg",
     savedAt: "Saved last week",
   },
   {
@@ -215,7 +215,7 @@ export const WISHLIST_ITEMS = [
     tag: "Spicy Favorite",
     tagTone: "bg-orange-600 text-white",
     dietary: "House Salsa",
-    image: "/images/dish-tacos.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-tacos.jpg",
     savedAt: "Saved last week",
   },
 ];
@@ -227,7 +227,7 @@ export const ORDER_SUMMARY_ITEMS = [
     options: "Medium-rare · Extra truffle aioli",
     qty: 1,
     price: "$16.50",
-    image: "/images/dish-burger.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-burger.jpg",
   },
   {
     id: 2,
@@ -235,7 +235,7 @@ export const ORDER_SUMMARY_ITEMS = [
     options: "Sushi rice · Ponzu on side",
     qty: 1,
     price: "$18.00",
-    image: "/images/dish-poke.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-poke.jpg",
   },
   {
     id: 5,
@@ -243,7 +243,7 @@ export const ORDER_SUMMARY_ITEMS = [
     options: "Vanilla bean gelato included",
     qty: 1,
     price: "$12.00",
-    image: "/images/dish-dessert.jpg",
+    image: process.env.PUBLIC_URL + "/images/dish-dessert.jpg",
   },
 ];
 
