@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/parminder100/crave-table-food-website/static/css/main.55e2f268.css",
-    "main.js": "/parminder100/crave-table-food-website/static/js/main.df8ceb82.js",
-    "static/js/453.7c1655d1.chunk.js": "/parminder100/crave-table-food-website/static/js/453.7c1655d1.chunk.js",
-    "index.html": "/parminder100/crave-table-food-website/index.html",
-    "main.55e2f268.css.map": "/parminder100/crave-table-food-website/static/css/main.55e2f268.css.map",
-    "main.df8ceb82.js.map": "/parminder100/crave-table-food-website/static/js/main.df8ceb82.js.map",
-    "453.7c1655d1.chunk.js.map": "/parminder100/crave-table-food-website/static/js/453.7c1655d1.chunk.js.map"
+    "main.css": "/crave-table-food-website/static/css/main.55e2f268.css",
+    "main.js": "/crave-table-food-website/static/js/main.62679927.js",
+    "static/js/453.7c1655d1.chunk.js": "/crave-table-food-website/static/js/453.7c1655d1.chunk.js",
+    "index.html": "/crave-table-food-website/index.html",
+    "main.55e2f268.css.map": "/crave-table-food-website/static/css/main.55e2f268.css.map",
+    "main.62679927.js.map": "/crave-table-food-website/static/js/main.62679927.js.map",
+    "453.7c1655d1.chunk.js.map": "/crave-table-food-website/static/js/453.7c1655d1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.55e2f268.css",
-    "static/js/main.df8ceb82.js"
+    "static/js/main.62679927.js"
   ]
 }
