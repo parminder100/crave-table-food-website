@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/crave-table-food-website/static/css/main.55e2f268.css",
-    "main.js": "/crave-table-food-website/static/js/main.ab8cd696.js",
+    "main.js": "/crave-table-food-website/static/js/main.d6c258c0.js",
     "static/js/453.7c1655d1.chunk.js": "/crave-table-food-website/static/js/453.7c1655d1.chunk.js",
     "index.html": "/crave-table-food-website/index.html",
     "main.55e2f268.css.map": "/crave-table-food-website/static/css/main.55e2f268.css.map",
-    "main.ab8cd696.js.map": "/crave-table-food-website/static/js/main.ab8cd696.js.map",
+    "main.d6c258c0.js.map": "/crave-table-food-website/static/js/main.d6c258c0.js.map",
     "453.7c1655d1.chunk.js.map": "/crave-table-food-website/static/js/453.7c1655d1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.55e2f268.css",
-    "static/js/main.ab8cd696.js"
+    "static/js/main.d6c258c0.js"
   ]
 }
